@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Integers of the form x^2 + y^2 + a^c + b^d: exception counts and congruence obstructions"
+authors:
+  - family-names: Mirzavaziri
+    given-names: Madjid
+    affiliation: "Ferdowsi University of Mashhad"
+  - family-names: Yaqubi
+    given-names: Daniel
+    affiliation: "University of Torbat-e Jam"
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/mirzavaziri/squares-plus-powers"
+keywords:
+  - sums of two squares
+  - powers
+  - Sun's conjecture
+  - exceptional set
+  - Wieferich primes

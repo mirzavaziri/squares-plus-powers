@@ -1,0 +1,12 @@
+{
+  "title": "Integers of the form x^2 + y^2 + a^c + b^d: exception counts and congruence obstructions",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "Python code (standard library only) for the representations n = x^2 + y^2 + a^c + b^d. It counts the exceptions up to 10^7 and 10^8 for the pairs (2,3), (3,5), (5,7), (2,11), (3,11), (3,7) and (5,13), finds the 19 pairs 2 <= a < b <= 20 with a complete congruence obstruction, recovers the least exception 535903 for two powers of 2, checks the minimum number of representations on (10^7, 2*10^7], and lists the Wieferich primes below 10^8 for the bases 2, 3 and 5. Each claim is printed as PASS or FAIL.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["sums of two squares", "powers", "Sun's conjecture", "exceptional set", "Wieferich primes"]
+}

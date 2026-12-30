@@ -1,0 +1,46 @@
+
+== Sums of two squares  (0.0 s)
+PASS  Fermat's criterion agrees with the sieve for 0 <= m <= 200 000
+PASS  216 341 sums of two squares in [1, 10^6]   [computed 216341]
+
+== Table 1: exceptions n >= 2 up to 10^7  (2.5 s)
+PASS  (2,3): 0 exceptions up to 10^7   [computed 0, first []]
+PASS  (3,5): 0 exceptions up to 10^7   [computed 0, first []]
+PASS  (5,7): 4 exceptions up to 10^7   [computed 4, first [5, 120, 78188, 715580]]
+PASS  (2,11): 5 exceptions up to 10^7   [computed 5, first [20721, 115953, 808689, 1349361, 8115441]]
+PASS  (3,11): 22 exceptions up to 10^7   [computed 22, first [6370, 25394, 116546, 128258, 409274, 446858]]
+PASS  (3,7): 823 exceptions up to 10^7   [computed 823, first [217, 1438, 1744, 1843, 2080, 2290]]
+PASS  (5,13): 2500002 exceptions up to 10^7   [computed 2500002, first [5, 9, 13, 17, 21, 25]]
+PASS  (3,7): the first exception is 217
+PASS  (3,11): the first exception is 6370
+PASS  (5,7): the exceptions up to 10^7 begin 5, 120   [[5, 120, 78188, 715580]]
+PASS  (5,13): every n = 1 (mod 4), 5 <= n <= 10^7, is an exception
+INFO  (5,13): the exceptions not = 1 (mod 4): [1512, 147840, 231956]
+
+== Two powers of the same base: (2,2)  (3.5 s)
+PASS  the least exception n >= 2 for x^2 + y^2 + 2^c + 2^d is 535 903   [[535903]]
+
+== Complete congruence obstructions among the 171 pairs 2 <= a < b <= 20  (3.5 s)
+PASS  171 pairs, 19 with an obstruction: modulus 4 six times, 8 ten times, 16 twice, 9 once   [computed [(4, 6), (8, 10), (9, 1), (16, 2)]]
+INFO  obstructed pairs (a, b, modulus): [(4, 9, 8), (4, 17, 8), (5, 9, 4), (5, 13, 4), (5, 17, 4), (7, 17, 16), (8, 9, 8), (8, 17, 8), (9, 12, 8), (9, 13, 4), (9, 16, 8), (9, 17, 4), (9, 20, 8), (10, 19, 9), (12, 17, 8), (13, 17, 4), (15, 17, 16), (16, 17, 8), (17, 20, 8)]
+
+== Wieferich primes (bases 2, 3, 5)  (3.9 s)
+PASS  odd Wieferich primes below 10^8: base 2 [1093, 3511], base 3 [11, 1006003], base 5 [20771, 40487, 53471161]   [computed {2: [1093, 3511], 3: [11, 1006003], 5: [20771, 40487, 53471161]}]
+PASS  no prime below that bound is Wieferich to two of the bases 2, 3, 5
+INFO  of these, the primes = 3 (mod 4): [11, 3511, 20771, 40487, 1006003]
+
+== Representation counts on (10^7, 2*10^7]  (126.1 s)
+PASS  (2,3): every n in (10^7, 2*10^7] has at least 11 representations (c, d)   [minimum 11 at n = 15993913]
+PASS  (3,5): some n in (9*10^6, 10^7] has only two representations (c, d)   [minimum 2 at n = 9481394]
+INFO  (3,5): the minimum on (10^7, 2*10^7] is 4, at n = 10796240
+
+== Table 1: exceptions n >= 2 up to 10^8  (226.5 s)
+PASS  (2,3): 0 exceptions up to 10^8   [computed 0]
+PASS  (3,5): 0 exceptions up to 10^8   [computed 0]
+PASS  (5,7): five new exceptions, all in [2.3*10^7, 3.7*10^7]   [[23874884, 29166386, 29727380, 35256380, 36820872]]
+PASS  (5,7): 9 exceptions up to 10^8   [computed 9]
+PASS  (2,11): the largest exception up to 10^8 is 60 949 233   [computed 60949233]
+PASS  (2,11): 6 exceptions up to 10^8   [computed 6]
+PASS  (3,11): 47 exceptions up to 10^8   [computed 47]
+
+26 checks, 26 passed, 0 failed, 269 s
