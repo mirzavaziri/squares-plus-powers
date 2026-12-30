@@ -1,5 +1,7 @@
 # Integers of the form x^2 + y^2 + a^c + b^d
 
+Archived version: [doi:10.5281/zenodo.25810675](https://doi.org/10.5281/zenodo.25810675).
+
 Verification code for the representations
 
     n = x^2 + y^2 + a^c + b^d      (x, y, c, d >= 0)

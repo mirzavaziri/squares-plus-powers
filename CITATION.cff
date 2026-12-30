@@ -11,6 +11,7 @@ authors:
 version: "1.0"
 license: MIT
 repository-code: "https://github.com/mirzavaziri/squares-plus-powers"
+doi: "10.5281/zenodo.25810675"
 keywords:
   - sums of two squares
   - powers
